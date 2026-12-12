@@ -115,7 +115,7 @@ export default function Hero() {
               {/* Photo container */}
               <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-sky-500/40 shadow-2xl shadow-sky-500/20 animate-pulse-glow">
                 <img
-                  src="/photo.jpeg"
+                  src={`${import.meta.env.BASE_URL}photo.jpeg`}
                   alt="Abhishek Gupta"
                   loading="eager"
                   className="w-full h-full object-cover object-center"
