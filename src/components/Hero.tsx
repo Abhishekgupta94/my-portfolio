@@ -115,7 +115,7 @@ export default function Hero() {
               {/* Photo container */}
               <div className="relative w-full h-full rounded-full overflow-hidden border-4 border-sky-500/40 shadow-2xl shadow-sky-500/20 animate-pulse-glow">
                 <img
-                  src="public/WhatsApp_Image_2026-05-04_at_2.55.28_PM.jpeg"
+                  src="/WhatsApp_Image_2026-05-04_at_2.55.28_PM.jpeg"
                   alt="Abhishek Gupta"
                   loading="lazy"
                   className="w-full h-full object-cover object-center"
