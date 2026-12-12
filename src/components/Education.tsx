@@ -9,7 +9,7 @@ const education = [
     location: 'Greater Noida',
     period: '2022 – 2026',
     score: 'CGPA: 8.0',
-    scoreLabel: 'Till 7th Semester',
+    scoreLabel: 'Till 8th Semester',
     current: true,
   },
   {
